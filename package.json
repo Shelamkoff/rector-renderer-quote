@@ -1,0 +1,37 @@
+{
+  "name": "@shelamkoff/rector-renderer-quote",
+  "version": "2.0.1",
+  "type": "module",
+  "license": "MIT",
+  "files": [
+    "src",
+    "LICENSE",
+    "NOTICE",
+    "THIRD_PARTY_LICENSES.txt"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shelamkoff/rector-renderer-quote.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "description": "Rector quote read-only renderer",
+  "exports": {
+    ".": {
+      "types": "./src/renderer/renderers/quote/index.d.ts",
+      "import": "./src/renderer/renderers/quote/index.js"
+    },
+    "./styles.css": "./src/styles/renderers/quote.css"
+  },
+  "dependencies": {
+    "@shelamkoff/rector-model": "2.0.1"
+  }
+}
