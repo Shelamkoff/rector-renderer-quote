@@ -11,8 +11,8 @@ const ICON_QUOTE = `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="2
 /**
  * Quote block renderer — callout style with icon
  * @param {string} classPrefix
- * @param {Record<string, import('../../../shared/localeTypes').LocaleValue>} _locale
- * @returns {import('../../runtimeTypes.js').BlockRendererDefinition<import('../../../shared/blockDataTypes.js').QuoteBlock>}
+ * @param {Record<string, import('@shelamkoff/rector-model/shared/localeTypes.js').LocaleValue>} _locale
+ * @returns {import('@shelamkoff/rector-model/renderer/runtimeTypes.js').BlockRendererDefinition<import('@shelamkoff/rector-model/shared/blockDataTypes.js').QuoteBlock>}
  */
 export function createQuoteRenderer(classPrefix, _locale) {
   return {
@@ -21,8 +21,8 @@ export function createQuoteRenderer(classPrefix, _locale) {
     styles: [styles],
 
     /**
-     * @param {import('../../../shared/blockDataTypes.js').QuoteBlock} block
-     * @param {import('../../runtimeTypes.js').InlineParser} parseInline
+     * @param {import('@shelamkoff/rector-model/shared/blockDataTypes.js').QuoteBlock} block
+     * @param {import('@shelamkoff/rector-model/renderer/runtimeTypes.js').InlineParser} parseInline
      * @returns {HTMLElement}
      */
     render(block, parseInline, context = { ownerDocument: globalThis.document }) {
