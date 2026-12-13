@@ -1,6 +1,6 @@
 # Rector quote renderer
 
-Import `createQuoteRenderer` from `@shelamkoff/rector-renderer-quote` and register the renderer with the [Rector renderer runtime](https://github.com/Shelamkoff/rector-distribution/tree/main/packages/renderer).
+Import `createQuoteRenderer` from `@shelamkoff/rector-renderer-quote` and register the renderer with the [Rector renderer runtime](https://github.com/Shelamkoff/editor/tree/master/packages/renderer).
 
 The package uses the shared [Rector document model](https://github.com/Shelamkoff/editor/tree/master/packages/model).
 
@@ -9,6 +9,6 @@ The package uses the shared [Rector document model](https://github.com/Shelamkof
 - `@shelamkoff/rector-renderer-quote` — JavaScript module and TypeScript declarations.
 - `@shelamkoff/rector-renderer-quote/styles.css` — Stylesheet.
 
-[Original quote source and integration tests](https://github.com/Shelamkoff/rector-distribution/tree/738f6958baefc862f97d9ccd217af6fab79353fd/renderer/renderers/quote)
+[Package source](./src) · [Integration tests](https://github.com/Shelamkoff/editor/tree/master/docs/tests/integration)
 
 [MIT license](LICENSE)
